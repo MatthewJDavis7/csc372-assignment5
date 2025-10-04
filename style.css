@@ -1,0 +1,51 @@
+header {
+    font-size: 2rem;
+    padding: 20px;
+    text-align: center;
+}
+
+div {
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    background: #fff;
+}
+
+#choices {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+img.choice {
+    width: 120px;
+    height: auto;
+    border: 2px solid gray;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+img.choice:hover {
+    transform: scale(1.1);
+}
+
+.title {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+img#result {
+    border: 2px solid gray;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+    width: 120px;
+    height: auto;
+}
